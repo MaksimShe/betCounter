@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Title</title>
+  <script src="./index.js" defer></script>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header>Bet Calculator</header>
+  <main>
+    <form class="calculator">
+      <div class="display"></div>
+      <input
+        class="input_number"
+        type="number"
+        step="any"
+        min="0"
+        placeholder="Enter your bet"
+      >
+      <input
+        class="coefficient"
+        type="number"
+        min="1"
+        step="any"
+        placeholder="Enter your coefficient"
+      >
+
+      <select class="operator_select">
+      </select>
+      <button class="btn_calculate" type="submit">
+        Calculate!
+      </button>
+    </form>
+    <div class="history_block">
+      <h3>History:</h3>
+      <div class="history"></div>
+    </div>
+    <button class="clear_history" hidden="hidden">Clear history</button>
+  </main>
+  <footer>
+    Developed by Maksym
+  </footer>
+</body>
+</html>
