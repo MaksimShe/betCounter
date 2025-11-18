@@ -78,7 +78,6 @@ form.addEventListener("submit", (event) => {
 
 function renderHistory() {
   history.replaceChildren();
-
   saveHistoryOfBets.forEach(historyBet => {
     console.log(historyBet);
     const div = document.createElement("div");
